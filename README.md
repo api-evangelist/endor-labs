@@ -294,11 +294,11 @@ Everything profiled for Endor Labs is published on APIs.io rather than in this r
 - [Endor Labs Version Upgrade Service API](https://apis.io/apis/endor-labs/endor-labs-versionupgradeservice-api/) — The VersionUpgradeService API from Endor Labs — 3 operation(s) for versionupgradeservice.
 - [Endor Labs VEX Export Service API](https://apis.io/apis/endor-labs/endor-labs-vexexportservice-api/) — The VEXExportService API from Endor Labs — 1 operation(s) for vexexportservice.
 - [Endor Labs Vulnerability Service API](https://apis.io/apis/endor-labs/endor-labs-vulnerabilityservice-api/) — The VulnerabilityService API from Endor Labs — 2 operation(s) for vulnerabilityservice.
-- [Endor Labs Api Key Service API](https://apis.io/apis/endor-labs/endor-labs-api-key-service-api/) — The Api Key Service API from Endor Labs, for api key service.
-- [Endor Labs Authentication Service API](https://apis.io/apis/endor-labs/endor-labs-authentication-service-api/) — The Authentication Service API from Endor Labs, for authentication service.
-- [Endor Labs Job Service API](https://apis.io/apis/endor-labs/endor-labs-job-service-api/) — The Job Service API from Endor Labs, for job service.
-- [Endor Labs Notification Service API](https://apis.io/apis/endor-labs/endor-labs-notification-service-api/) — The Notification Service API from Endor Labs, for notification service.
-- [Endor Labs Query Service API](https://apis.io/apis/endor-labs/endor-labs-query-service-api/) — The Query Service API from Endor Labs, for query service.
+- [Endor Labs Api Key Service API](https://apis.io/apis/endor-labs/endor-labs-api-key-service-api/) — The Api Key Service API from Endor Labs — 2 operation(s) for api key service.
+- [Endor Labs Authentication Service API](https://apis.io/apis/endor-labs/endor-labs-authentication-service-api/) — The Authentication Service API from Endor Labs — 2 operation(s) for authentication service.
+- [Endor Labs Job Service API](https://apis.io/apis/endor-labs/endor-labs-job-service-api/) — The Job Service API from Endor Labs — 4 operation(s) for job service.
+- [Endor Labs Notification Service API](https://apis.io/apis/endor-labs/endor-labs-notification-service-api/) — The Notification Service API from Endor Labs — 3 operation(s) for notification service.
+- [Endor Labs Query Service API](https://apis.io/apis/endor-labs/endor-labs-query-service-api/) — The Query Service API from Endor Labs — 1 operation(s) for query service.
 
 ### Published properties
 
@@ -316,7 +316,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Endor Labs Agentic Access](https://apis.io/agentic-access/endor-labs/endor-labs-agentic-access/)
 
-#### JSON Schema (120)
+#### JSON Schema (300)
 
 The data models the API reads and writes.
 
@@ -345,7 +345,7 @@ The data models the API reads and writes.
 - [AISastContextSummaryServiceUpdateAISastContextSummaryBody](https://apis.io/schemas/endor-labs/endor-labs-aisast-context-summary-service-update-aisast-context-summary-body/)
 - [AISastCustomerContextServiceCreateAISastCustomerContextBody](https://apis.io/schemas/endor-labs/endor-labs-aisast-customer-context-service-create-aisast-customer-context-body/)
 - [AISastCustomerContextServiceUpdateAISastCustomerContextBody](https://apis.io/schemas/endor-labs/endor-labs-aisast-customer-context-service-update-aisast-customer-context-body/)
-- …and 95 more published on APIs.io
+- …and 275 more published on APIs.io
 
 #### JSON-LD (1)
 
